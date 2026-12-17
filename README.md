@@ -24,7 +24,7 @@ Une vue est une table virtuelle défine par une requéte SQL ,utiliser pour simp
 On peut utiliser la vue comme une table (Exemple de requete SELECT):<br>
 <img width="488" height="191" alt="Use view" src="https://github.com/user-attachments/assets/9fe7c613-b75f-47a8-bdf5-fc8e547efe3d" /><br>
 Les vues seront limitée lorsqu'on utilise avec une fonction d'aggrégation ou (GROUP BY , ORDER BY ) et la mise à jour sera difficile.<br><img width="519" height="161" alt="vue2" src="https://github.com/user-attachments/assets/aa550c75-d2b8-47ca-bf08-eba49335cb37" /><br>
-La modification d'une vue se fait par ALTER VIEW:<img width="598" height="185" alt="modifier vue" src="https://github.com/user-attachments/assets/c1b017b3-50aa-4f35-8972-7620bd6a6695" /><br>
+La modification d'une vue se fait par ALTER VIEW:<br><img width="598" height="185" alt="modifier vue" src="https://github.com/user-attachments/assets/c1b017b3-50aa-4f35-8972-7620bd6a6695" /><br>
 Etape 6:Les sous-requetes<br>
 Une sous-requête est une requête SQL imbriquée à l'intérieur d'une autre requête.<br>
 Exemple d'affichage les étudiants a une moyenne supérieure au moyen de classe:<br>
